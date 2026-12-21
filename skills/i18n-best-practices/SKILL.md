@@ -70,6 +70,10 @@ Name a key by what it is for (`button.save`), not by its text; otherwise a chang
 and in every translation file. Where the library uses the source text as the ID (gettext, Lingui), add a comment or
 context for the translator instead.
 
+When the meaning changes (another action, another promise), use a new key; when only the wording improves, keep it.
+Existing translations, customer layers and released app versions still hold the old meaning, and a new key shows them
+as missing instead of silently outdated.
+
 ## 7. One key per meaning
 
 The same English word may need two translations elsewhere: "Open" as a verb ("Open the file") and as an adjective
