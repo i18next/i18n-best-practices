@@ -70,9 +70,10 @@ Name a key by what it is for (`button.save`), not by its text; otherwise a chang
 and in every translation file. Where the library uses the source text as the ID (gettext, Lingui), add a comment or
 context for the translator instead.
 
-When the meaning changes (another action, another promise), use a new key; when only the wording improves, keep it.
-Existing translations, customer layers and released app versions still hold the old meaning, and a new key shows them
-as missing instead of silently outdated.
+When the meaning changes (another action, another promise), add a new key; when only the wording improves, keep it.
+Existing translations, customer layers and released app versions still hold the old meaning under the old key. The new
+key shows up as missing in each language instead of silently outdated. Don't rename the old key: that carries its old
+translations over.
 
 ## 7. One key per meaning
 
